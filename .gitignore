@@ -1,0 +1,21 @@
+# Güvenlik ve Local Dosyalar
+*.pem
+*.key
+.env
+.DS_Store
+
+# Build ve Paket Dosyaları
+*.tar
+*.gz
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Klasörler
+node_modules/
+venv/
+.idea/
+.vscode/
+outputs/
+uploads/

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    container_name: stt-app
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/outputs:/app/outputs
+    environment:
+      - PORT=8000
+    restart: unless-stopped
