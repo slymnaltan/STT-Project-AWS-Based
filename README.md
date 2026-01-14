@@ -2,7 +2,7 @@
 
 This project is a comprehensive web application designed to convert audio files into text (Speech-to-Text), summarize the text, and generate PDF reports.
 
-<img width="1920" height="1080" alt="Ekran Görüntüsü (23)" src="https://github.com/user-attachments/assets/fd06ed96-c0e8-4a55-8726-85b99828f5f0" />
+<img width="1920" height="866" alt="Ekran Görüntüsü (23)" src="https://github.com/user-attachments/assets/ad68904a-e93e-4e37-83ff-2499319dedad" />
 
 ## 🛠 Tech Stack
 
