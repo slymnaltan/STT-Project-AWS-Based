@@ -115,3 +115,6 @@ sudo docker build -t stt-app .
 sudo docker run -d -p 80:8000 --restart always --name stt-app stt-app
 ```
 Your site is now live at `http://YOUR_SERVER_IP/index.html`!
+
+<img width="1730" height="752" alt="Ekran görüntüsü 2026-01-14 154039" src="https://github.com/user-attachments/assets/24177cc0-bbc0-4b0b-827d-b25073831dbd" />
+
